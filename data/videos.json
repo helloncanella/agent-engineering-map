@@ -1,6 +1,6 @@
 {
  "channel": "https://www.youtube.com/@aiDotEngineer",
- "collected": "2026-11-30",
+ "collected": "2026-12-02",
  "components": [
   {
    "id": "C1",
@@ -246,11 +246,226 @@
  ],
  "videos": [
   {
+   "url": "https://www.youtube.com/watch?v=TI9MiZJnFSg",
+   "title": "Building World-Class GTM into an Agent — Mihail Eric, Monaco",
+   "published": "2026-12-01",
+   "length_s": 0,
+   "views": 7120,
+   "scores": {
+    "C2": 8,
+    "C3": 5,
+    "C5": 7
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction"
+    },
+    {
+     "t": "2:12",
+     "title": "Monaco’s AI native revenue platform"
+    },
+    {
+     "t": "3:11",
+     "title": "What makes world-class go-to-market"
+    },
+    {
+     "t": "6:35",
+     "title": "The architecture of a vertical AI harness"
+    },
+    {
+     "t": "8:35",
+     "title": "Domain data and dynamic enrichment"
+    },
+    {
+     "t": "10:10",
+     "title": "Agent workspaces and custom MCP tools"
+    },
+    {
+     "t": "11:17",
+     "title": "User memory, organization memory and reflections"
+    },
+    {
+     "t": "13:09",
+     "title": "Monaco agents and custom workflows"
+    },
+    {
+     "t": "15:29",
+     "title": "Evaluations grounded in domain expertise"
+    },
+    {
+     "t": "16:36",
+     "title": "Reengagement and lookalike agents"
+    },
+    {
+     "t": "19:05",
+     "title": "Shared tools for sales and engineering"
+    },
+    {
+     "t": "20:37",
+     "title": "Monaco for Monaco and embedded domain experts"
+    },
+    {
+     "t": "23:24",
+     "title": "Lessons for building vertical AI products"
+    },
+    {
+     "t": "24:46",
+     "title": "Q&A: memory, teams and outbound strategy"
+    }
+   ],
+   "description": "Building a useful sales agent means capturing the judgment of experienced sellers, not just automating outreach. Mihail Eric explains how Monaco combines company data, agent workspaces, evolving memory and expert guided evaluations in its GTM platform. He walks through reengagement and lookalike prospecting agents, then describes how shared tools, internal product use and embedding sales experts in the product team help turn domain knowledge into working software.\n\nSpeaker info:\n- https://www.mihaileric.com/\n- https://www.monaco.com/\n\nTimestamps:\n0:00 - Introduction\n2:12 - Monaco’s AI native revenue platform\n3:11 - What makes world-class go-to-market\n6:35 - The architecture of a vertical AI harness\n8:35 - Domain data and dynamic enrichment\n10:10 - Agent workspaces and custom MCP tools\n11:17 - User memory, organization memory and reflections\n13:09 - Monaco agents and custom workflows\n15:29 - Evaluations grounded in domain expertise\n16:36 - Reengagement and lookalike agents\n19:05 - Shared tools for sales and engineering\n20:37 - Monaco for Monaco and embedded domain experts\n23:24 - Lessons for building vertical AI products\n24:46 - Q&A: memory, teams and outbound strategy",
+   "scored_by": "model",
+   "views_date": "2026-12-02"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=sMkeP2FQWbc",
+   "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+   "published": "2026-12-01",
+   "length_s": 0,
+   "views": 19675,
+   "scores": {
+    "C2": 10,
+    "C3": 9,
+    "C4": 6,
+    "C5": 4
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction"
+    },
+    {
+     "t": "1:13",
+     "title": "From dashboards to data grounded agents"
+    },
+    {
+     "t": "2:30",
+     "title": "Patterns from Ramp, Stripe and DoorDash"
+    },
+    {
+     "t": "4:32",
+     "title": "Reusing the modern data stack"
+    },
+    {
+     "t": "6:20",
+     "title": "Why the MCP web fails for analytics"
+    },
+    {
+     "t": "9:04",
+     "title": "Fivetran’s internal agent architecture"
+    },
+    {
+     "t": "10:38",
+     "title": "Giving agents a map of the database"
+    },
+    {
+     "t": "13:49",
+     "title": "Unstructured data and vector indexes"
+    },
+    {
+     "t": "14:47",
+     "title": "Building an F1 analyst with BigQuery and dbt"
+    },
+    {
+     "t": "18:33",
+     "title": "Connectors, embeddings, evaluations and hybrid queries"
+    },
+    {
+     "t": "21:50",
+     "title": "Live demo: asking the F1 data agent"
+    },
+    {
+     "t": "26:24",
+     "title": "Why the data team should own context"
+    }
+   ],
+   "description": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts.\n\nSpeaker info:\n- https://www.fivetran.com/people/george-fraser\n- https://fivetran.com/docs/context-layer/agents-schema\n\nTimestamps:\n0:00 - Introduction\n1:13 - From dashboards to data grounded agents\n2:30 - Patterns from Ramp, Stripe and DoorDash\n4:32 - Reusing the modern data stack\n6:20 - Why the MCP web fails for analytics\n9:04 - Fivetran’s internal agent architecture\n10:38 - Giving agents a map of the database\n13:49 - Unstructured data and vector indexes\n14:47 - Building an F1 analyst with BigQuery and dbt\n18:33 - Connectors, embeddings, evaluations and hybrid queries\n21:50 - Live demo: asking the F1 data agent\n26:24 - Why the data team should own context",
+   "scored_by": "model",
+   "views_date": "2026-12-02"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk",
+   "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+   "published": "2026-11-30",
+   "length_s": 0,
+   "views": 12889,
+   "scores": {
+    "C2": 5,
+    "C3": 7,
+    "C7": 7
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction"
+    },
+    {
+     "t": "2:32",
+     "title": "Enterprise context beneath the AI tools"
+    },
+    {
+     "t": "5:08",
+     "title": "When two connectors give different answers"
+    },
+    {
+     "t": "6:58",
+     "title": "Three kinds of data collisions"
+    },
+    {
+     "t": "9:23",
+     "title": "Role based access as a starting point"
+    },
+    {
+     "t": "10:10",
+     "title": "Evaluation suites and CI checks"
+    },
+    {
+     "t": "13:01",
+     "title": "Three judges: owners, evidence and intuition"
+    },
+    {
+     "t": "16:40",
+     "title": "Read, reversible and irreversible actions"
+    },
+    {
+     "t": "17:58",
+     "title": "Measuring routing quality"
+    },
+    {
+     "t": "18:47",
+     "title": "Open ownership and connector questions"
+    },
+    {
+     "t": "20:15",
+     "title": "Three steps to take next week"
+    },
+    {
+     "t": "22:15",
+     "title": "Q&A: analytics versus transactional data"
+    },
+    {
+     "t": "24:10",
+     "title": "Q&A: reusing APIs through MCP"
+    },
+    {
+     "t": "25:40",
+     "title": "Q&A: where to enforce access controls"
+    }
+   ],
+   "description": "Connecting more tools can make an enterprise assistant less reliable when those tools disagree. Utkarsh Shrivastava shares lessons from rolling out Netflix’s internal agentic suite to more than 10,000 employees. He explains why MCP connections alone cannot resolve data ownership or ambiguous metrics, then outlines role based access controls, regression evaluations, continuous integration and three judges for resolving conflicts: owners, evidence and intuition.\n\nSpeaker info:\n- https://dev.to/dailycontext/what-it-actually-takes-to-roll-out-ai-across-netflix-18h8\n\nTimestamps:\n0:00 - Introduction\n2:32 - Enterprise context beneath the AI tools\n5:08 - When two connectors give different answers\n6:58 - Three kinds of data collisions\n9:23 - Role based access as a starting point\n10:10 - Evaluation suites and CI checks\n13:01 - Three judges: owners, evidence and intuition\n16:40 - Read, reversible and irreversible actions\n17:58 - Measuring routing quality\n18:47 - Open ownership and connector questions\n20:15 - Three steps to take next week\n22:15 - Q&A: analytics versus transactional data\n24:10 - Q&A: reusing APIs through MCP\n25:40 - Q&A: where to enforce access controls",
+   "scored_by": "model",
+   "views_date": "2026-12-02"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
    "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
    "published": "2026-11-30",
    "length_s": 0,
-   "views": 8420,
+   "views": 36285,
    "scores": {
     "C2": 8,
     "C4": 4,
@@ -319,14 +534,14 @@
    ],
    "description": "As agents take on longer goals, the bottleneck shifts to human attention. Sydney Runkle explains how proactive agents respond to events and schedules, and how memory helps them learn from past context, feedback and outcomes. Using LangChain examples, she explores dreaming pipelines, useful silence, review interfaces and gradual autonomy, then answers questions about organizational memory, permissions and keeping memories relevant.\n\nSpeaker info:\n- https://github.com/sydney-runkle\n- https://www.langchain.com/blog/what-weve-learned-building-proactive-agents\n\nTimestamps:\n0:00 - Introduction\n1:18 - Async work, goals and memory\n4:04 - Events and schedules\n6:18 - Human attention as a scarce resource\n8:04 - Memory from context, feedback and outcomes\n12:09 - Dreaming and personal preferences\n13:53 - Useful actions and useful silence\n15:03 - Interfaces built for review\n16:58 - Goal constraints and gradual autonomy\n18:29 - Orchestration and context for humans\n19:59 - Q&A: memory, skills and tools\n22:12 - Permissions and organizational memory\n24:43 - Memory updates and maintenance\n26:57 - Salience, expiry and memory representations",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
    "title": "The True Cost of AI Coding — Scott Tolinski, @syntaxfm",
    "published": "2026-11-29",
    "length_s": 0,
-   "views": 49205,
+   "views": 79174,
    "scores": {
     "C12": 7,
     "SF": 4
@@ -384,14 +599,14 @@
    ],
    "description": "One more prompt can turn into another hour at the keyboard. Scott Tolinski shares his experience of AI coding stress alongside a developer survey with more than 4,000 responses. He examines the pull of variable rewards, pressure to ship more, decision fatigue from parallel agents, and changing coding skills, then discusses habits that help him protect attention and time away from screens.\n\nSpeaker info:\n- https://tolin.ski/\n- https://github.com/stolinski\n- https://syntax.fm/\n\nTimestamps:\n0:00 - Introduction\n1:29 - Personal experience with stress and AI coding\n3:58 - Survey results: difficulty stopping\n6:11 - The pull of variable rewards\n7:30 - Pressure to produce more\n9:16 - Parallel agents and decision fatigue\n11:51 - Changing enjoyment of coding\n13:36 - Coding skills and learning new habits\n17:25 - Building better habits\n19:30 - Reducing overload and stepping away\n21:21 - Phone agents and work boundaries\n23:33 - Q&A: status updates and context switching",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
    "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
    "published": "2026-11-29",
    "length_s": 0,
-   "views": 108602,
+   "views": 205299,
    "scores": {
     "C2": 8,
     "C3": 4,
@@ -453,14 +668,14 @@
    ],
    "description": "An agent can produce a valid tool call and still violate the rules of your domain. Frank Coyle shows how ontologies add logical constraints around probabilistic LLMs, using an agent loop to locate checks before and after tool execution. He connects shared definitions and reusable vocabularies to knowledge graphs, Claude Code hooks, and validation with Pydantic, SHACL and SPARQL.\n\nSpeaker info:\n- https://www.frank-coyle.ai/\n- https://dev.to/frank_coyle_969c2658e185c\n- https://www.codesupreme.ai/\n\nTimestamps:\n0:00 - Introduction\n1:45 - Agentic AI meets ontologies\n3:23 - Why language models need guardrails\n5:41 - Loops and computability\n7:27 - Inside an agent tool loop\n9:09 - Where guardrails fit\n11:31 - Claude Code hooks\n13:27 - Defining terms before building an ontology\n16:21 - Reusing existing ontologies\n18:33 - OntoExplorer\n20:28 - RDFS and OWL reasoning\n24:16 - Validation, policy and provenance",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
    "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
    "published": "2026-11-28",
    "length_s": 0,
-   "views": 43201,
+   "views": 49614,
    "scores": {
     "C2": 4,
     "C3": 6,
@@ -470,14 +685,14 @@
    "chapters": [],
    "description": "Millions of people use Workday to check their pay, book time off and find their team, and most of those requests are too simple to wait on a full LLM turn. Scott Roberts, principal engineer at Workday, shows how Workday's Sana uses Jev as a System One model from the UI to the database: picking the right action card while you type, and running inside DuckDB as a SQL filter.\n\nSpeaker info:\n- https://www.workday.com",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
    "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
    "published": "2026-11-28",
    "length_s": 0,
-   "views": 13314,
+   "views": 14309,
    "scores": {
     "C8": 7,
     "C10": 9,
@@ -536,14 +751,14 @@
    ],
    "description": "ZoomInfo's agent reported that it scheduled an email. It never did, and the LLM judge checking its work approved it anyway. Brian Kennedy, an engineer on ZoomInfo's agentic platform, shows how an audit of 500 production steps found the judge was right only 65% of the time, often trusting the agent's story over the tool results. The fix: replace one big \"is this good?\" with seven small yes-or-no questions answered by Jev. In shadow mode across 37,000 decisions it caught twice as many failed tools, running 10x faster and 40x cheaper.\n\nSpeaker info:\n- https://www.zoominfo.com\n\nTimestamps:\n0:00 - An email that was never sent\n1:42 - Agent Teams at ZoomInfo\n3:12 - One judge for every kind of job\n3:57 - The judge was right 65% of the time\n4:46 - The story vs the receipts\n5:31 - Small yes-or-no questions instead\n7:01 - Seven questions in one call\n7:46 - Thresholds and an LLM fallback\n8:31 - Shadow mode: 37,000 decisions\n9:16 - 10x faster, 40x cheaper\n10:01 - Post-condition checks\n10:50 - What you can do today",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
    "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
    "published": "2026-11-27",
    "length_s": 0,
-   "views": 14169,
+   "views": 15023,
    "scores": {
     "C1": 10,
     "C8": 7
@@ -597,14 +812,14 @@
    ],
    "description": "Most steps in an AI product are bounded decisions, not generation: classifying a query, routing to an expert, ranking suggestions, checking a citation. Chinmay Goyal, a software engineer on Glean Assistant, shows how Glean moved these steps to Jev, TypeSafe's decision model. The results include expert routing with about 8x lower latency, follow-up suggestions on time in 99.2% of cases with zero invalid outputs, consistent citation checks, and security-classifier recall rising from 31.5% to 90.2%. He closes with a simple rule for when to use a decision model.\n\nSpeaker info:\n- https://www.glean.com\n\nTimestamps:\n0:00 - Most AI steps are bounded decisions\n0:57 - LLMs, open models, fine-tuning or Jev\n2:27 - How Glean evaluates changes\n3:12 - Query classification\n3:57 - Expert routing at 8x lower latency\n5:27 - Ranking follow-up suggestions\n7:46 - Zero invalid outputs\n8:31 - Self-tuning thresholds\n10:01 - Consistent LLM-as-judge for citations\n12:16 - Security recall from 31.5% to 90.2%\n14:31 - When to use a decision model",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=cYcYfM9Mvwo",
    "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
    "published": "2026-11-27",
    "length_s": 0,
-   "views": 147571,
+   "views": 164149,
    "scores": {
     "C1": 7,
     "C8": 4
@@ -674,14 +889,14 @@
    ],
    "description": "Cloudflare bet early that AI models would get smaller and network latency would matter. Instead models grew to trillions of parameters, so Cloudflare pivoted to serving them. Then System 1 decision models arrived, and Cloudflare trained its own over a weekend and shipped four models in three weeks. Michelle Chen, group PM for Workers AI, tells that story and demos Clef and Cleric alongside an LLM on a CI triage task: about 2x faster, 72% cheaper and 94% fewer tokens, with the same answer.\n\nSpeaker info:\n- https://www.cloudflare.com\n\nTimestamps:\n0:00 - Why Cloudflare became a neolab\n1:42 - From CDN to edge infrastructure\n2:27 - Workers and compute primitives\n3:12 - Storage for full-stack apps\n3:57 - Workers AI bets on small models\n4:42 - Models got bigger instead\n6:12 - Serving trillion-parameter models\n7:42 - Waiting for the east wind\n8:27 - System 1 models arrive\n9:57 - Training Clef in 48 hours\n11:27 - Cleric, the extraction model\n13:46 - Demo: triaging a CI failure\n16:46 - 2x faster, 72% cheaper, 94% fewer tokens\n17:31 - What people are building\n18:16 - Go onwards",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=bFcob2p6u3A",
    "title": "Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI",
    "published": "2026-11-26",
    "length_s": 0,
-   "views": 49728,
+   "views": 56033,
    "scores": {},
    "keywords": [],
    "chapters": [
@@ -744,14 +959,14 @@
    ],
    "description": "When execution is nearly free, ambition is about how you approach the work, not how many tokens you spend. Jason Liu of OpenAI's developer experience team takes on three fears: that AI means more slop, that it erodes critical thinking, and that it will replace us. His answers: own the work you ship, build the language to describe what good looks like, and use AI to pursue the fields you set aside for software. He draws on photography's effect on painting, his time in art school and his own projects in drums, 3D printing and chips.\n\nSpeaker info:\n- https://x.com/jxnl\n- https://openai.com\n\nTimestamps:\n0:00 - From developer experience to everything experience\n1:42 - Three principles of ambition\n2:27 - Will AI just create more slop?\n3:16 - The painter and the camera\n5:31 - Self-erasure vs ownership\n7:05 - Describing what good looks like\n8:35 - What taste really means\n9:20 - You are the discriminator\n10:05 - Learning typography, motion and design\n10:54 - If you want good taste, you have to eat\n12:24 - Make space to explore\n13:09 - Pursue the fields you gave up\n16:13 - Drums, 3D printing and chips\n17:43 - Inspire the next generation",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=1S4hx3wgvBE",
    "title": "Stop Building Software Factories — Justin McCarthy, Diffusion",
    "published": "2026-11-26",
    "length_s": 0,
-   "views": 52280,
+   "views": 55445,
    "scores": {
     "C1": 5,
     "C4": 4,
@@ -812,14 +1027,14 @@
    ],
    "description": "Most of the time you don't know what you want yet, so putting new ideas through a factory wastes time and tokens. Justin McCarthy, founder and CEO of Diffusion, argues for brownfield factories instead: continuous loops that keep the promises of software customers already pay for, getting faster, cheaper and safer around the clock. He explains why these factories simplify with every model release and why one takes about a week to stand up. Then he raises the stakes: with code now abundant, engineers need to build a demand factory that finds what customers will actually buy.\n\nTimestamps:\n0:00 - Diffusing the models into the economy\n0:57 - Where software factories came from\n2:27 - Stop building software factories\n3:12 - Greenfield discovery vs brownfield\n4:46 - Promises and feedback loops\n6:16 - Continuous, 24/7 factories\n8:31 - Factories simplify over time\n10:50 - The same, but faster, cheaper, safer\n11:35 - Stand one up in a week\n12:20 - Too much software, not enough demand\n13:50 - Building a demand factory\n15:20 - Fill your brand envelope",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=wrfbI5eyLAI",
    "title": "1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic",
    "published": "2026-11-25",
    "length_s": 0,
-   "views": 28489,
+   "views": 29265,
    "scores": {
     "C2": 6,
     "C3": 4,
@@ -885,14 +1100,14 @@
    ],
    "description": "A team of 1,000 Claude agents formalized Fermat's Last Theorem in Lean over about 30 hours, using nothing but Git and a database, with no domain-specific harness and no human steering on the solution. Lance Martin shows how the lead agent built its own coordination tables and how the team reassigned itself as the work progressed. Then he turns to memory: why stronger models know what to write down, how Claude's Pokemon memory got tighter from Sonnet 3.7 to Fable 5, and how \"dreaming\" over transcripts fixes poisoned memories and builds better wikis.\n\nSpeaker info:\n- https://x.com/RLanceMartin\n- https://www.anthropic.com\n\nTimestamps:\n0:00 - Fermat's Last Theorem\n0:57 - Formalizing the proof in Lean\n2:27 - 1,000 agents, no domain harness\n3:57 - The lead agent builds its own tables\n5:27 - Agents reassign themselves over 30 hours\n7:01 - Memory: understood backwards, lived forwards\n8:31 - Daily memory vs long-term knowledge\n9:16 - Stronger models use memory better\n10:46 - Pokemon memory: Sonnet 3.7 vs Fable 5\n12:16 - Dreaming over transcripts and notes\n13:46 - Dreaming fixes a poisoned memory\n15:16 - Building a company wiki\n17:35 - Dreaming fills the gaps",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=Xyb1Bn_L2U4",
    "title": "How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp",
    "published": "2026-11-25",
    "length_s": 0,
-   "views": 57799,
+   "views": 60045,
    "scores": {
     "C2": 4,
     "C12": 4
@@ -962,14 +1177,14 @@
    ],
    "description": "Amp spun out of Sourcegraph with 21 people and, unable to hire for a year, was forced to work in a radically different way. Quinn Slack explains what that looks like: no task tracker, no PMs, one meeting a week, everything done in the agent, and tiny monitored pushes instead of big releases. He shows Amp's bug-report loop that fixes the issue and emails everyone affected, why they built their own CRM instead of using Salesforce, and how a company with more than $100M in ARR runs 40 to 50 times more efficiently. His advice: get out of the cage.\n\nSpeaker info:\n- https://x.com/sqs\n- https://ampcode.com\n\nTimestamps:\n0:00 - The moment agents changed everything\n1:42 - Trying to change a 200-person company\n2:27 - Enterprise-ready is dead\n3:12 - Differentiation when agents build features\n4:46 - Spinning out Amp with 21 people\n6:16 - Staying at 21 while competitors hire\n7:01 - Everything happens in the agent\n7:50 - Ship in tiny, monitored pushes\n8:35 - Agents that prove their work\n9:20 - The bug report loop\n10:50 - Dictate to your agent\n12:24 - Building our own CRM\n14:39 - No PMs, one meeting a week\n16:13 - $100M ARR, 40-50x more efficient\n16:58 - Get out of the cage",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=TvsF67C2F54",
    "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
    "published": "2026-11-24",
    "length_s": 0,
-   "views": 57356,
+   "views": 60228,
    "scores": {
     "C2": 4,
     "C8": 4,
@@ -1045,7 +1260,7 @@
    ],
    "description": "Jarred Sumner, creator of Bun, recently merged a PR of several million lines that adds an ahead-of-time compiler to Bun, the runtime behind Claude Code. It went through five rewrites in about a month, and the result uses about 4x less memory and starts about 2x faster. He explains why the team made JavaScript faster instead of rewriting Claude Code in Rust, why tests that predate the project are what make agent-written code trustworthy, and what he actually does all day while 140 agents write code.\n\nSpeaker info:\n- https://x.com/jarredsumner\n- https://bun.sh\n\nTimestamps:\n0:00 - A multi-million-line PR for Bun\n1:42 - Five rewrites in a month\n2:27 - Testing decides the approach\n3:57 - Why not rewrite Claude Code in Rust\n4:42 - 4x less memory, 2x faster startup\n6:12 - Types as predictions\n6:57 - Tests that predate the project\n8:27 - Three versions that must agree\n9:12 - Write in batches, then fix\n10:46 - When the code was slop\n12:21 - 140 agents at once\n13:06 - Build times and the fifth rewrite\n15:21 - Long-lived subagents\n16:51 - Hourly scorecards and fuzzing\n19:06 - What you actually do all day\n20:36 - Lessons for large agent projects",
    "scored_by": "model",
-   "views_date": "2026-11-30"
+   "views_date": "2026-12-02"
   },
   {
    "url": "https://www.youtube.com/watch?v=SRhXgeNluIk",
