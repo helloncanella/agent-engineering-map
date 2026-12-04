@@ -1,6 +1,6 @@
 {
  "channel": "https://www.youtube.com/@aiDotEngineer",
- "collected": "2026-12-03",
+ "collected": "2026-12-04",
  "components": [
   {
    "id": "C1",
@@ -246,11 +246,258 @@
  ],
  "videos": [
   {
+   "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
+   "title": "Fighting Slop — Ankit Jain, Aviator",
+   "published": "2026-12-04",
+   "length_s": 0,
+   "views": 734,
+   "scores": {
+    "C2": 4,
+    "C4": 4,
+    "C6": 4,
+    "C10": 6,
+    "C12": 7
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Fighting slop as AI code grows"
+    },
+    {
+     "t": "1:27",
+     "title": "Three attempts to improve code review"
+    },
+    {
+     "t": "3:51",
+     "title": "Why teams review code"
+    },
+    {
+     "t": "6:43",
+     "title": "A six step framework for review"
+    },
+    {
+     "t": "8:08",
+     "title": "Argue before a pull request exists"
+    },
+    {
+     "t": "9:34",
+     "title": "Capture intent and acceptance criteria"
+    },
+    {
+     "t": "11:18",
+     "title": "Codify repeated comments into rules"
+    },
+    {
+     "t": "14:00",
+     "title": "Prove behavior with evidence"
+    },
+    {
+     "t": "15:07",
+     "title": "Debate decisions with humans"
+    },
+    {
+     "t": "18:15",
+     "title": "Own the guardrails"
+    },
+    {
+     "t": "19:48",
+     "title": "Results after a year"
+    },
+    {
+     "t": "21:40",
+     "title": "Rolling out the first 90 days"
+    }
+   ],
+   "description": "Four times as many pull requests overwhelmed Aviator’s existing review process, Ankit Jain reports. He explains how his nine engineer team moved from reading diffs to reviewing intent, decisions and evidence. His six step framework covers agents arguing before a pull request, capturing intent, codifying repeated comments, proving behavior, debating decisions and owning guardrails. Concrete examples show where deterministic checks help and why humans still need to understand the system.\n\nSpeaker info:\n- https://x.com/ankitxg\n- https://www.linkedin.com/in/ankitjaindce/\n- https://www.aviator.co/verify\n\nTimestamps:\n0:00 - Fighting slop as AI code grows\n1:27 - Three attempts to improve code review\n3:51 - Why teams review code\n6:43 - A six step framework for review\n8:08 - Argue before a pull request exists\n9:34 - Capture intent and acceptance criteria\n11:18 - Codify repeated comments into rules\n14:00 - Prove behavior with evidence\n15:07 - Debate decisions with humans\n18:15 - Own the guardrails\n19:48 - Results after a year\n21:40 - Rolling out the first 90 days",
+   "scored_by": "model",
+   "views_date": "2026-12-04"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
+   "title": "Should This Merge? — Itamar Friedman, Qodo",
+   "published": "2026-12-04",
+   "length_s": 0,
+   "views": 9467,
+   "scores": {
+    "C10": 6,
+    "C12": 6
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "The pull request review bottleneck"
+    },
+    {
+     "t": "2:06",
+     "title": "Findings versus merge risk"
+    },
+    {
+     "t": "2:45",
+     "title": "Damage, blast radius and complexity"
+    },
+    {
+     "t": "4:45",
+     "title": "Explain risk like a senior reviewer"
+    },
+    {
+     "t": "5:55",
+     "title": "Mitigate risk and assess it again"
+    },
+    {
+     "t": "6:39",
+     "title": "Three lanes for review and approval"
+    },
+    {
+     "t": "9:20",
+     "title": "Appendix: independent scoring and PR labels"
+    }
+   ],
+   "description": "A code review can find no defects and still approve a risky change. Itamar Friedman explains how to assess merge risk through three separate signals: blast radius, behavioral complexity and potential damage. He shows how concise explanations, repeated risk checks and different review policies can route routine pull requests toward automatic approval while escalating uncertain or consequential changes to people.\n\nSpeaker info:\n- https://www.linkedin.com/in/itamarf/\n- https://www.qodo.ai/\n\nTimestamps:\n0:00 - The pull request review bottleneck\n2:06 - Findings versus merge risk\n2:45 - Damage, blast radius and complexity\n4:45 - Explain risk like a senior reviewer\n5:55 - Mitigate risk and assess it again\n6:39 - Three lanes for review and approval\n9:20 - Appendix: independent scoring and PR labels",
+   "scored_by": "model",
+   "views_date": "2026-12-04"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
+   "title": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
+   "published": "2026-12-03",
+   "length_s": 0,
+   "views": 28593,
+   "scores": {
+    "C2": 10,
+    "C3": 9,
+    "C4": 10,
+    "C5": 4,
+    "C9": 5,
+    "SF": 5
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction and workshop goal"
+    },
+    {
+     "t": "3:00",
+     "title": "Tools, context and guardrails"
+    },
+    {
+     "t": "6:26",
+     "title": "What fails without a harness"
+    },
+    {
+     "t": "8:28",
+     "title": "Why harnesses are domain specific"
+    },
+    {
+     "t": "11:18",
+     "title": "Starting with an empty conversation loop"
+    },
+    {
+     "t": "17:09",
+     "title": "Adding file access and the agent tool loop"
+    },
+    {
+     "t": "22:09",
+     "title": "Building a tool registry"
+    },
+    {
+     "t": "26:26",
+     "title": "Usage budgets and permission gates"
+    },
+    {
+     "t": "32:33",
+     "title": "Context management, caching and compaction"
+    },
+    {
+     "t": "38:24",
+     "title": "Comparing cached and uncached requests"
+    },
+    {
+     "t": "42:19",
+     "title": "Phases and subagents for longer tasks"
+    },
+    {
+     "t": "45:50",
+     "title": "Running the harness locally with IBM Granite"
+    },
+    {
+     "t": "48:40",
+     "title": "Changing domains: browser tools"
+    },
+    {
+     "t": "52:15",
+     "title": "Build versus buy: managed harnesses"
+    },
+    {
+     "t": "56:18",
+     "title": "Practical takeaways and evaluation"
+    },
+    {
+     "t": "58:46",
+     "title": "Software factories and future harnesses"
+    }
+   ],
+   "description": "An empty loop becomes a coding agent when it can inspect files, use tools and act on their results. Tejas Kumar builds the surrounding harness step by step, adding permissions, usage budgets, context management and task phases. He then runs the same machinery with a local IBM Granite model and browser tools, showing which parts of an agent platform are reusable and which belong to your application.\n\nSpeaker info:\n- https://x.com/TejasKumar_\n- https://www.linkedin.com/in/tejasq/\n- https://tej.as/blog/how-to-build-a-coding-agent-harness\n\nTimestamps:\n0:00 - Introduction and workshop goal\n3:00 - Tools, context and guardrails\n6:26 - What fails without a harness\n8:28 - Why harnesses are domain specific\n11:18 - Starting with an empty conversation loop\n17:09 - Adding file access and the agent tool loop\n22:09 - Building a tool registry\n26:26 - Usage budgets and permission gates\n32:33 - Context management, caching and compaction\n38:24 - Comparing cached and uncached requests\n42:19 - Phases and subagents for longer tasks\n45:50 - Running the harness locally with IBM Granite\n48:40 - Changing domains: browser tools\n52:15 - Build versus buy: managed harnesses\n56:18 - Practical takeaways and evaluation\n58:46 - Software factories and future harnesses",
+   "scored_by": "model",
+   "views_date": "2026-12-04"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5cLSqc4i3WY",
+   "title": "What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs",
+   "published": "2026-12-03",
+   "length_s": 0,
+   "views": 13880,
+   "scores": {
+    "C7": 4,
+    "C8": 9
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "What faster AI could unlock"
+    },
+    {
+     "t": "1:49",
+     "title": "Waiting for a coding agent"
+    },
+    {
+     "t": "3:20",
+     "title": "What web latency taught us"
+    },
+    {
+     "t": "5:55",
+     "title": "Faster tokens versus more tokens"
+    },
+    {
+     "t": "8:05",
+     "title": "Matching accelerators to inference"
+    },
+    {
+     "t": "10:35",
+     "title": "Tool calls become the next bottleneck"
+    },
+    {
+     "t": "12:15",
+     "title": "Putting security agents in the request path"
+    },
+    {
+     "t": "15:07",
+     "title": "Building for an ultrafast future"
+    }
+   ],
+   "description": "A two minute coding agent turn can break a builder’s flow. Natalie Serrino of Gimlet Labs shows why inference latency changes what developers can build. She explains the tradeoff between token speed and throughput, demonstrates heterogeneous inference across accelerators, and explores tool calls as the next bottleneck. A security demo contrasts detecting an attack afterward with blocking it in the request path.\n\nSpeaker info:\n- https://x.com/nserrino\n- https://www.linkedin.com/in/natalieserrino/\n- https://gimletlabs.ai/\n\nTimestamps:\n0:00 - What faster AI could unlock\n1:49 - Waiting for a coding agent\n3:20 - What web latency taught us\n5:55 - Faster tokens versus more tokens\n8:05 - Matching accelerators to inference\n10:35 - Tool calls become the next bottleneck\n12:15 - Putting security agents in the request path\n15:07 - Building for an ultrafast future",
+   "scored_by": "model",
+   "views_date": "2026-12-04"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=EQHbmhPT4oY",
    "title": "From Filesystems to Databases — Joe Zein, Soal Labs",
    "published": "2026-12-03",
    "length_s": 0,
-   "views": 3268,
+   "views": 15470,
    "scores": {
     "C2": 10,
     "C3": 4,
@@ -317,14 +564,14 @@
    ],
    "description": "An AI connector does not turn decades of private equity folders into a usable database. Joe Zein walks through the engineering work between those two states: deduplication, document parsing, typed extraction and entity resolution. He explains why the system of record lives in Postgres, where graph computations help, and how scoped MCP tools, human review and ongoing intake keep institutional knowledge usable for agents.\n\nSpeaker info:\n- https://soallabs.com/\n\nTimestamps:\n0:00 - Turning private equity folders into AI context\n1:23 - Why institutional context matters\n4:12 - From RAG and MCP to a system of record\n7:53 - Designing the data and context layers\n11:39 - The eight stage pipeline\n12:27 - Cataloging and deduplication\n13:41 - Classifying files before extraction\n14:57 - Parsing PDFs, tables and spreadsheets\n16:04 - The extraction cascade and provenance\n18:15 - Resolving entities across the archive\n19:38 - Graphs, record matching and clustering\n22:18 - Postgres and graphs do different jobs\n23:26 - Scoped MCP tools and reviewed writes\n25:14 - Keeping the system current",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
    "title": "Closing the Agentic Loop — Kent C. Dodds",
    "published": "2026-12-02",
    "length_s": 0,
-   "views": 15857,
+   "views": 35230,
    "scores": {
     "C2": 4,
     "C4": 7,
@@ -410,14 +657,14 @@
    ],
    "description": "Kent C. Dodds shows how he manages a 1.5 million line codebase with coding agents. He walks through the workflow behind Kody, using a map of reusable primitives, architectural decision records and a short AGENTS.md to guide implementation. Pull request contracts and deterministic shipping checks keep intent and verification explicit. Friction logs, feature flags, tested backups and production feedback complete a loop that leaves humans focused on product decisions and outcomes.\n\nSpeaker info:\n- https://kentcdodds.com/\n- https://x.com/kentcdodds\n- https://kody.codes/\n\nTimestamps:\n0:00 - Introduction\n2:28 - How autonomous is your codebase?\n8:03 - Earning trust through three pillars\n11:08 - Token budgets and local inference\n14:08 - Auditing and mapping your codebase\n21:55 - Recording architectural decisions\n30:09 - Keeping AGENTS.md small\n32:54 - Durable human work as agents improve\n38:21 - A pull request template for agents\n40:42 - Reversible decisions and merge policies\n42:27 - Cleanup and progressive disclosure\n45:18 - Verification and test cleanup\n47:05 - System diagrams and existing primitives\n50:20 - A deterministic Ship PR loop\n53:06 - Risk based merges and production checks\n54:29 - Friction logs that improve the workflow\n57:50 - Feature flags and tested recovery\n59:55 - Closing the feedback loop",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=L7hEflQAQeg",
    "title": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath",
    "published": "2026-12-02",
    "length_s": 0,
-   "views": 7663,
+   "views": 10066,
    "scores": {
     "C4": 7,
     "C10": 7,
@@ -460,14 +707,14 @@
    ],
    "description": "Not every step in an automation needs a general purpose LLM. Chibi Vikram and Kevin Bernstein show how UiPath combines deterministic workflows, fast Jev decisions and deeper agent reasoning in Maestro Flow. A live fraud investigation leads into experiments with tournament reranking and email classification, illustrating how evaluation driven search can uncover useful architectures and concentrate expensive reasoning where it adds value.\n\nSpeaker info:\nChibi Vikram:\n- https://www.linkedin.com/in/chibivikram/\nKevin Bernstein:\n- https://www.linkedin.com/in/kevin-bernstein-685b863/\nResources:\n- https://www.uipath.com/product/maestro/flow\n\nTimestamps:\n0:00 - Introduction\n1:16 - Deterministic automation and focused decisions\n3:10 - System 1 and System 2 in Maestro Flow\n4:07 - Live account fraud investigation\n7:42 - Reranking and hill climbing\n10:14 - Tournament reranking\n11:54 - Email classification and routing\n15:08 - Try Maestro Flow",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=TI9MiZJnFSg",
    "title": "Building World-Class GTM into an Agent — Mihail Eric, Monaco",
    "published": "2026-12-01",
    "length_s": 0,
-   "views": 19582,
+   "views": 23124,
    "scores": {
     "C2": 8,
     "C3": 5,
@@ -534,14 +781,14 @@
    ],
    "description": "Building a useful sales agent means capturing the judgment of experienced sellers, not just automating outreach. Mihail Eric explains how Monaco combines company data, agent workspaces, evolving memory and expert guided evaluations in its GTM platform. He walks through reengagement and lookalike prospecting agents, then describes how shared tools, internal product use and embedding sales experts in the product team help turn domain knowledge into working software.\n\nSpeaker info:\n- https://www.mihaileric.com/\n- https://www.monaco.com/\n\nTimestamps:\n0:00 - Introduction\n2:12 - Monaco’s AI native revenue platform\n3:11 - What makes world-class go-to-market\n6:35 - The architecture of a vertical AI harness\n8:35 - Domain data and dynamic enrichment\n10:10 - Agent workspaces and custom MCP tools\n11:17 - User memory, organization memory and reflections\n13:09 - Monaco agents and custom workflows\n15:29 - Evaluations grounded in domain expertise\n16:36 - Reengagement and lookalike agents\n19:05 - Shared tools for sales and engineering\n20:37 - Monaco for Monaco and embedded domain experts\n23:24 - Lessons for building vertical AI products\n24:46 - Q&A: memory, teams and outbound strategy",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=sMkeP2FQWbc",
    "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
    "published": "2026-12-01",
    "length_s": 0,
-   "views": 36258,
+   "views": 43212,
    "scores": {
     "C2": 10,
     "C3": 9,
@@ -601,14 +848,14 @@
    ],
    "description": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts.\n\nSpeaker info:\n- https://www.fivetran.com/people/george-fraser\n- https://fivetran.com/docs/context-layer/agents-schema\n\nTimestamps:\n0:00 - Introduction\n1:13 - From dashboards to data grounded agents\n2:30 - Patterns from Ramp, Stripe and DoorDash\n4:32 - Reusing the modern data stack\n6:20 - Why the MCP web fails for analytics\n9:04 - Fivetran’s internal agent architecture\n10:38 - Giving agents a map of the database\n13:49 - Unstructured data and vector indexes\n14:47 - Building an F1 analyst with BigQuery and dbt\n18:33 - Connectors, embeddings, evaluations and hybrid queries\n21:50 - Live demo: asking the F1 data agent\n26:24 - Why the data team should own context",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk",
    "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
    "published": "2026-11-30",
    "length_s": 0,
-   "views": 15209,
+   "views": 16052,
    "scores": {
     "C2": 5,
     "C3": 7,
@@ -675,14 +922,14 @@
    ],
    "description": "Connecting more tools can make an enterprise assistant less reliable when those tools disagree. Utkarsh Shrivastava shares lessons from rolling out Netflix’s internal agentic suite to more than 10,000 employees. He explains why MCP connections alone cannot resolve data ownership or ambiguous metrics, then outlines role based access controls, regression evaluations, continuous integration and three judges for resolving conflicts: owners, evidence and intuition.\n\nSpeaker info:\n- https://dev.to/dailycontext/what-it-actually-takes-to-roll-out-ai-across-netflix-18h8\n\nTimestamps:\n0:00 - Introduction\n2:32 - Enterprise context beneath the AI tools\n5:08 - When two connectors give different answers\n6:58 - Three kinds of data collisions\n9:23 - Role based access as a starting point\n10:10 - Evaluation suites and CI checks\n13:01 - Three judges: owners, evidence and intuition\n16:40 - Read, reversible and irreversible actions\n17:58 - Measuring routing quality\n18:47 - Open ownership and connector questions\n20:15 - Three steps to take next week\n22:15 - Q&A: analytics versus transactional data\n24:10 - Q&A: reusing APIs through MCP\n25:40 - Q&A: where to enforce access controls",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
    "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
    "published": "2026-11-30",
    "length_s": 0,
-   "views": 41972,
+   "views": 44540,
    "scores": {
     "C2": 8,
     "C4": 4,
@@ -751,14 +998,14 @@
    ],
    "description": "As agents take on longer goals, the bottleneck shifts to human attention. Sydney Runkle explains how proactive agents respond to events and schedules, and how memory helps them learn from past context, feedback and outcomes. Using LangChain examples, she explores dreaming pipelines, useful silence, review interfaces and gradual autonomy, then answers questions about organizational memory, permissions and keeping memories relevant.\n\nSpeaker info:\n- https://github.com/sydney-runkle\n- https://www.langchain.com/blog/what-weve-learned-building-proactive-agents\n\nTimestamps:\n0:00 - Introduction\n1:18 - Async work, goals and memory\n4:04 - Events and schedules\n6:18 - Human attention as a scarce resource\n8:04 - Memory from context, feedback and outcomes\n12:09 - Dreaming and personal preferences\n13:53 - Useful actions and useful silence\n15:03 - Interfaces built for review\n16:58 - Goal constraints and gradual autonomy\n18:29 - Orchestration and context for humans\n19:59 - Q&A: memory, skills and tools\n22:12 - Permissions and organizational memory\n24:43 - Memory updates and maintenance\n26:57 - Salience, expiry and memory representations",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
    "title": "The True Cost of AI Coding — Scott Tolinski, @syntaxfm",
    "published": "2026-11-29",
    "length_s": 0,
-   "views": 93412,
+   "views": 103103,
    "scores": {
     "C12": 7,
     "SF": 4
@@ -816,14 +1063,14 @@
    ],
    "description": "One more prompt can turn into another hour at the keyboard. Scott Tolinski shares his experience of AI coding stress alongside a developer survey with more than 4,000 responses. He examines the pull of variable rewards, pressure to ship more, decision fatigue from parallel agents, and changing coding skills, then discusses habits that help him protect attention and time away from screens.\n\nSpeaker info:\n- https://tolin.ski/\n- https://github.com/stolinski\n- https://syntax.fm/\n\nTimestamps:\n0:00 - Introduction\n1:29 - Personal experience with stress and AI coding\n3:58 - Survey results: difficulty stopping\n6:11 - The pull of variable rewards\n7:30 - Pressure to produce more\n9:16 - Parallel agents and decision fatigue\n11:51 - Changing enjoyment of coding\n13:36 - Coding skills and learning new habits\n17:25 - Building better habits\n19:30 - Reducing overload and stepping away\n21:21 - Phone agents and work boundaries\n23:33 - Q&A: status updates and context switching",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
    "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
    "published": "2026-11-29",
    "length_s": 0,
-   "views": 254347,
+   "views": 282877,
    "scores": {
     "C2": 8,
     "C3": 4,
@@ -885,14 +1132,14 @@
    ],
    "description": "An agent can produce a valid tool call and still violate the rules of your domain. Frank Coyle shows how ontologies add logical constraints around probabilistic LLMs, using an agent loop to locate checks before and after tool execution. He connects shared definitions and reusable vocabularies to knowledge graphs, Claude Code hooks, and validation with Pydantic, SHACL and SPARQL.\n\nSpeaker info:\n- https://www.frank-coyle.ai/\n- https://dev.to/frank_coyle_969c2658e185c\n- https://www.codesupreme.ai/\n\nTimestamps:\n0:00 - Introduction\n1:45 - Agentic AI meets ontologies\n3:23 - Why language models need guardrails\n5:41 - Loops and computability\n7:27 - Inside an agent tool loop\n9:09 - Where guardrails fit\n11:31 - Claude Code hooks\n13:27 - Defining terms before building an ontology\n16:21 - Reusing existing ontologies\n18:33 - OntoExplorer\n20:28 - RDFS and OWL reasoning\n24:16 - Validation, policy and provenance",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
    "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
    "published": "2026-11-28",
    "length_s": 0,
-   "views": 53075,
+   "views": 55761,
    "scores": {
     "C2": 4,
     "C3": 6,
@@ -902,14 +1149,14 @@
    "chapters": [],
    "description": "Millions of people use Workday to check their pay, book time off and find their team, and most of those requests are too simple to wait on a full LLM turn. Scott Roberts, principal engineer at Workday, shows how Workday's Sana uses Jev as a System One model from the UI to the database: picking the right action card while you type, and running inside DuckDB as a SQL filter.\n\nSpeaker info:\n- https://www.workday.com",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
    "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
    "published": "2026-11-28",
    "length_s": 0,
-   "views": 14660,
+   "views": 14924,
    "scores": {
     "C8": 7,
     "C10": 9,
@@ -968,7 +1215,7 @@
    ],
    "description": "ZoomInfo's agent reported that it scheduled an email. It never did, and the LLM judge checking its work approved it anyway. Brian Kennedy, an engineer on ZoomInfo's agentic platform, shows how an audit of 500 production steps found the judge was right only 65% of the time, often trusting the agent's story over the tool results. The fix: replace one big \"is this good?\" with seven small yes-or-no questions answered by Jev. In shadow mode across 37,000 decisions it caught twice as many failed tools, running 10x faster and 40x cheaper.\n\nSpeaker info:\n- https://www.zoominfo.com\n\nTimestamps:\n0:00 - An email that was never sent\n1:42 - Agent Teams at ZoomInfo\n3:12 - One judge for every kind of job\n3:57 - The judge was right 65% of the time\n4:46 - The story vs the receipts\n5:31 - Small yes-or-no questions instead\n7:01 - Seven questions in one call\n7:46 - Thresholds and an LLM fallback\n8:31 - Shadow mode: 37,000 decisions\n9:16 - 10x faster, 40x cheaper\n10:01 - Post-condition checks\n10:50 - What you can do today",
    "scored_by": "model",
-   "views_date": "2026-12-03"
+   "views_date": "2026-12-04"
   },
   {
    "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
