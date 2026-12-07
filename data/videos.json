@@ -1,6 +1,6 @@
 {
  "channel": "https://www.youtube.com/@aiDotEngineer",
- "collected": "2026-12-06",
+ "collected": "2026-12-07",
  "components": [
   {
    "id": "C1",
@@ -246,11 +246,192 @@
  ],
  "videos": [
   {
+   "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+   "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+   "published": "2026-12-07",
+   "length_s": 0,
+   "views": 70,
+   "scores": {
+    "C1": 7,
+    "C2": 6,
+    "C4": 8,
+    "C8": 4
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction"
+    },
+    {
+     "t": "1:35",
+     "title": "How models learn agentic work"
+    },
+    {
+     "t": "2:52",
+     "title": "Rebuilding the harness around Bash"
+    },
+    {
+     "t": "5:42",
+     "title": "Shorter system prompts"
+    },
+    {
+     "t": "6:18",
+     "title": "Comparing harness accuracy and cost"
+    },
+    {
+     "t": "9:11",
+     "title": "Demos: structured tools versus Bash"
+    },
+    {
+     "t": "11:11",
+     "title": "Why stronger models chain more commands"
+    },
+    {
+     "t": "13:10",
+     "title": "Measuring token efficiency"
+    },
+    {
+     "t": "13:58",
+     "title": "Code Mode, MCP and what comes next"
+    }
+   ],
+   "description": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason to retest the tools and instructions around it.\n\nSpeaker info:\n- https://www.philschmid.de/\n- https://github.com/philschmid\n- https://www.philschmid.de/code-mode\n\nTimestamps:\n0:00 - Introduction\n1:35 - How models learn agentic work\n2:52 - Rebuilding the harness around Bash\n5:42 - Shorter system prompts\n6:18 - Comparing harness accuracy and cost\n9:11 - Demos: structured tools versus Bash\n11:11 - Why stronger models chain more commands\n13:10 - Measuring token efficiency\n13:58 - Code Mode, MCP and what comes next",
+   "scored_by": "model",
+   "views_date": "2026-12-07"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
+   "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry",
+   "published": "2026-12-07",
+   "length_s": 0,
+   "views": 6783,
+   "scores": {
+    "C2": 7,
+    "C10": 7,
+    "C12": 4
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction"
+    },
+    {
+     "t": "1:56",
+     "title": "Migrating a codebase to Effect"
+    },
+    {
+     "t": "3:29",
+     "title": "How swallowed errors survive a migration"
+    },
+    {
+     "t": "5:06",
+     "title": "Static analysis rules and ignore lists"
+    },
+    {
+     "t": "6:36",
+     "title": "Temporary and permanent skills"
+    },
+    {
+     "t": "8:35",
+     "title": "Preserving business logic while migrating"
+    },
+    {
+     "t": "10:13",
+     "title": "Migration failures in production"
+    },
+    {
+     "t": "11:53",
+     "title": "Benchmarking rules and skills together"
+    },
+    {
+     "t": "15:29",
+     "title": "Shortcuts and public interface changes"
+    },
+    {
+     "t": "18:17",
+     "title": "How tools change agent behavior"
+    },
+    {
+     "t": "20:47",
+     "title": "What linters change"
+    },
+    {
+     "t": "22:15",
+     "title": "A practical migration checklist"
+    }
+   ],
+   "description": "A migration can compile, pass tests and still leave two incompatible ways of doing everything. Justin Poehnelt shows how he used static analysis rules, shrinking ignore lists and temporary skills to finish an Effect migration. His benchmarks compare rules, skills and linters, revealing how different constraints change agent shortcuts, public interfaces, testing behavior and cost. The goal is a completed migration that preserves the intended business logic.\n\nSpeaker info:\n- https://justin.poehnelt.com/\n- https://x.com/JPoehnelt\n- https://justin.poehnelt.com/posts/finishing-agent-migrations-ast-grep/\n\nTimestamps:\n0:00 - Introduction\n1:56 - Migrating a codebase to Effect\n3:29 - How swallowed errors survive a migration\n5:06 - Static analysis rules and ignore lists\n6:36 - Temporary and permanent skills\n8:35 - Preserving business logic while migrating\n10:13 - Migration failures in production\n11:53 - Benchmarking rules and skills together\n15:29 - Shortcuts and public interface changes\n18:17 - How tools change agent behavior\n20:47 - What linters change\n22:15 - A practical migration checklist",
+   "scored_by": "model",
+   "views_date": "2026-12-07"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
+   "title": "Machine Trust — CJ Avilla, Anthropic",
+   "published": "2026-12-06",
+   "length_s": 0,
+   "views": 12175,
+   "scores": {
+    "C7": 10
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction"
+    },
+    {
+     "t": "2:33",
+     "title": "Trust and the limits of verification"
+    },
+    {
+     "t": "5:59",
+     "title": "Common agent failure modes"
+    },
+    {
+     "t": "7:23",
+     "title": "How institutions manufacture trust"
+    },
+    {
+     "t": "10:50",
+     "title": "Four layers of agent trust and the model"
+    },
+    {
+     "t": "14:21",
+     "title": "Bounding agents and protecting credentials"
+    },
+    {
+     "t": "16:30",
+     "title": "Base policies and human signed ceilings"
+    },
+    {
+     "t": "19:05",
+     "title": "Watching agents and automated checks"
+    },
+    {
+     "t": "21:32",
+     "title": "Session security reviews and OpenTelemetry"
+    },
+    {
+     "t": "23:27",
+     "title": "Responding and limiting the blast radius"
+    },
+    {
+     "t": "25:26",
+     "title": "Build trustworthy systems for the next model"
+    }
+   ],
+   "description": "Trust becomes a design problem when agents act beyond what people can inspect. CJ Avilla develops a framework for trustworthy AI systems built around the model, boundaries, observation and response. Using Claude Managed Agents examples, he explains how credentials, network limits, session reviews and human signed policy ceilings can constrain autonomy, then shows how evidence can expand or shrink permissions and limit the damage when something goes wrong.\n\nSpeaker info:\n- https://www.cjav.dev/\n- https://github.com/cjavdev\n- https://platform.claude.com/cookbook/managed-agents-cma-agent-security-review\n\nTimestamps:\n0:00 - Introduction\n2:33 - Trust and the limits of verification\n5:59 - Common agent failure modes\n7:23 - How institutions manufacture trust\n10:50 - Four layers of agent trust and the model\n14:21 - Bounding agents and protecting credentials\n16:30 - Base policies and human signed ceilings\n19:05 - Watching agents and automated checks\n21:32 - Session security reviews and OpenTelemetry\n23:27 - Responding and limiting the blast radius\n25:26 - Build trustworthy systems for the next model",
+   "scored_by": "model",
+   "views_date": "2026-12-07"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
    "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
    "published": "2026-12-06",
    "length_s": 0,
-   "views": 1311,
+   "views": 31085,
    "scores": {
     "C1": 8,
     "C2": 4,
@@ -309,14 +490,14 @@
    ],
    "description": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks and improvements to memory movement and launch overhead.\n\nSpeaker info:\n- https://philipkiely.com/\n- https://x.com/philipkiely\n- https://www.baseten.co/inference-engineering/\n\nTimestamps:\n0:00 - Introduction\n2:22 - Request routing before inference optimization\n5:25 - Predicting task success and cost\n7:10 - Controlling benchmark noise\n8:30 - Learning useful routing signals\n11:44 - Evaluating routers and latency\n14:23 - Prefix caching and session affinity\n15:35 - When context compaction pays off\n17:56 - Agentic kernels in production\n19:40 - Model and kernel level optimization\n20:39 - Fusion and kernel launch overhead\n22:45 - Image generation workloads and whole system results",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
    "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
    "published": "2026-12-05",
    "length_s": 0,
-   "views": 15273,
+   "views": 25952,
    "scores": {
     "C2": 8,
     "C4": 9,
@@ -405,14 +586,14 @@
    ],
    "description": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matters before pursuing more open ended systems.\n\nSpeaker info:\n- https://x.com/yacinelearning\n- https://www.linkedin.com/in/yacinemahdid/\n- https://datadom.co/\n\nTimestamps:\n0:00 - Introduction and the agent loop\n4:10 - Compaction: managing a growing context\n6:12 - External context and recursive language models\n9:14 - Code as the interface to tools\n10:33 - Continual harnesses and reusable learning\n13:39 - Sandbox boundaries and reward hacking\n16:05 - Orchestrators and specialized workers\n18:20 - Agent communication and monitoring\n22:04 - Autoresearch and the limits of repeated search\n26:00 - Failure modes: benchmarks, persistence and verification\n31:01 - Manufacturing data and expert feedback\n33:47 - Industrial quoting and domain expertise\n37:51 - Agent assisted video editing\n41:46 - Harnesses, explicit rules and expert review\n46:04 - The outer loop and context memory hierarchy\n48:58 - Using specialized models as tools\n50:39 - Learned context editing\n52:35 - Continual training and model collapse risks\n56:10 - Practical steps: traces, outcomes and feedback",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
    "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
    "published": "2026-12-05",
    "length_s": 0,
-   "views": 10631,
+   "views": 13232,
    "scores": {
     "C10": 9,
     "C12": 7
@@ -454,14 +635,14 @@
    ],
    "description": "When agents can build almost anything, deciding what deserves to exist becomes the hard part. Ishaan Dey shares lessons from designing and shipping Google Antigravity: scale with improving model intelligence, revisit assumptions that stronger models make obsolete, and give users room to create their own tools. Through examples from agent swarms, plugins and the agent manager interface, he argues for fast iteration that protects human judgment.\n\nSpeaker info:\n- https://www.ishaand.com/\n- https://x.com/ishaandey_\n- https://antigravity.google/\n\nTimestamps:\n0:00 - Introduction\n2:34 - The Antigravity feedback loop at Google\n3:21 - Scale with improving intelligence\n5:01 - Rebuild your foundations\n7:02 - Create a platform for ambition\n9:15 - Protect human judgment\n10:08 - Rethinking the agent manager interface\n11:50 - Make room to think",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
    "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
    "published": "2026-12-05",
    "length_s": 0,
-   "views": 15108,
+   "views": 17340,
    "scores": {
     "C2": 10,
     "C3": 9,
@@ -521,14 +702,14 @@
    ],
    "description": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts.\n\nSpeaker info:\n- https://www.fivetran.com/people/george-fraser\n- https://fivetran.com/docs/context-layer/agents-schema\n\nTimestamps:\n0:00 - Introduction\n1:13 - From dashboards to data grounded agents\n2:30 - Patterns from Ramp, Stripe and DoorDash\n4:32 - Reusing the modern data stack\n6:20 - Why the MCP web fails for analytics\n9:04 - Fivetran’s internal agent architecture\n10:38 - Giving agents a map of the database\n13:49 - Unstructured data and vector indexes\n14:47 - Building an F1 analyst with BigQuery and dbt\n18:33 - Connectors, embeddings, evaluations and hybrid queries\n21:50 - Live demo: asking the F1 data agent\n26:24 - Why the data team should own context",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
    "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
    "published": "2026-12-04",
    "length_s": 0,
-   "views": 38363,
+   "views": 45039,
    "scores": {
     "C2": 6,
     "C4": 8,
@@ -623,14 +804,14 @@
    ],
    "description": "A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automations and human steering, then discuss code review, team collaboration and the limits of handing off longer software tasks.\n\nSpeaker info:\nRoss Cefalu:\n- https://www.linkedin.com/in/rcefalu/\nDex Horthy:\n- https://x.com/dexhorthy\nWorkshop resource:\n- https://github.com/humanlayer/skills\n\nTimestamps:\n0:00 - Introduction\n1:33 - From prompts to delegated workstreams\n3:30 - Development, migrations and automation use cases\n9:11 - Setting up compute, goals and involvement\n11:47 - Orchestrators, agents and machines\n16:07 - Shared context across a long project\n18:14 - Pull requests and recurring automations\n21:46 - Q&A: models and development workflows\n24:27 - Dex Horthy: a running workstream demo\n29:06 - RPI skills, planning and automation triggers\n34:14 - Agent communication and human steering\n36:21 - Planning and architecture on a larger team\n39:27 - PR walkthroughs, semantic diffs and validation\n42:00 - Turning review patterns into skills and lint rules\n47:01 - Integration limits and trusting AI reviews\n49:53 - Keeping specs and code aligned\n51:50 - Worktrees versus cloud sandboxes\n54:44 - Uses beyond engineering\n55:53 - Review bottlenecks and measuring improvements\n58:32 - Team collaboration and closing questions",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
    "title": "Fighting Slop — Ankit Jain, Aviator",
    "published": "2026-12-04",
    "length_s": 0,
-   "views": 24003,
+   "views": 27215,
    "scores": {
     "C2": 4,
     "C4": 4,
@@ -691,14 +872,14 @@
    ],
    "description": "Four times as many pull requests overwhelmed Aviator’s existing review process, Ankit Jain reports. He explains how his nine engineer team moved from reading diffs to reviewing intent, decisions and evidence. His six step framework covers agents arguing before a pull request, capturing intent, codifying repeated comments, proving behavior, debating decisions and owning guardrails. Concrete examples show where deterministic checks help and why humans still need to understand the system.\n\nSpeaker info:\n- https://x.com/ankitxg\n- https://www.linkedin.com/in/ankitjaindce/\n- https://www.aviator.co/verify\n\nTimestamps:\n0:00 - Fighting slop as AI code grows\n1:27 - Three attempts to improve code review\n3:51 - Why teams review code\n6:43 - A six step framework for review\n8:08 - Argue before a pull request exists\n9:34 - Capture intent and acceptance criteria\n11:18 - Codify repeated comments into rules\n14:00 - Prove behavior with evidence\n15:07 - Debate decisions with humans\n18:15 - Own the guardrails\n19:48 - Results after a year\n21:40 - Rolling out the first 90 days",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
    "title": "Should This Merge? — Itamar Friedman, Qodo",
    "published": "2026-12-04",
    "length_s": 0,
-   "views": 21180,
+   "views": 22443,
    "scores": {
     "C10": 6,
     "C12": 6
@@ -736,14 +917,14 @@
    ],
    "description": "A code review can find no defects and still approve a risky change. Itamar Friedman explains how to assess merge risk through three separate signals: blast radius, behavioral complexity and potential damage. He shows how concise explanations, repeated risk checks and different review policies can route routine pull requests toward automatic approval while escalating uncertain or consequential changes to people.\n\nSpeaker info:\n- https://www.linkedin.com/in/itamarf/\n- https://www.qodo.ai/\n\nTimestamps:\n0:00 - The pull request review bottleneck\n2:06 - Findings versus merge risk\n2:45 - Damage, blast radius and complexity\n4:45 - Explain risk like a senior reviewer\n5:55 - Mitigate risk and assess it again\n6:39 - Three lanes for review and approval\n9:20 - Appendix: independent scoring and PR labels",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
    "title": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
    "published": "2026-12-03",
    "length_s": 0,
-   "views": 66325,
+   "views": 75788,
    "scores": {
     "C2": 10,
     "C3": 9,
@@ -821,14 +1002,14 @@
    ],
    "description": "An empty loop becomes a coding agent when it can inspect files, use tools and act on their results. Tejas Kumar builds the surrounding harness step by step, adding permissions, usage budgets, context management and task phases. He then runs the same machinery with a local IBM Granite model and browser tools, showing which parts of an agent platform are reusable and which belong to your application.\n\nSpeaker info:\n- https://x.com/TejasKumar_\n- https://www.linkedin.com/in/tejasq/\n- https://tej.as/blog/how-to-build-a-coding-agent-harness\n\nTimestamps:\n0:00 - Introduction and workshop goal\n3:00 - Tools, context and guardrails\n6:26 - What fails without a harness\n8:28 - Why harnesses are domain specific\n11:18 - Starting with an empty conversation loop\n17:09 - Adding file access and the agent tool loop\n22:09 - Building a tool registry\n26:26 - Usage budgets and permission gates\n32:33 - Context management, caching and compaction\n38:24 - Comparing cached and uncached requests\n42:19 - Phases and subagents for longer tasks\n45:50 - Running the harness locally with IBM Granite\n48:40 - Changing domains: browser tools\n52:15 - Build versus buy: managed harnesses\n56:18 - Practical takeaways and evaluation\n58:46 - Software factories and future harnesses",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=5cLSqc4i3WY",
    "title": "What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs",
    "published": "2026-12-03",
    "length_s": 0,
-   "views": 17784,
+   "views": 18281,
    "scores": {
     "C7": 4,
     "C8": 9
@@ -870,14 +1051,14 @@
    ],
    "description": "A two minute coding agent turn can break a builder’s flow. Natalie Serrino of Gimlet Labs shows why inference latency changes what developers can build. She explains the tradeoff between token speed and throughput, demonstrates heterogeneous inference across accelerators, and explores tool calls as the next bottleneck. A security demo contrasts detecting an attack afterward with blocking it in the request path.\n\nSpeaker info:\n- https://x.com/nserrino\n- https://www.linkedin.com/in/natalieserrino/\n- https://gimletlabs.ai/\n\nTimestamps:\n0:00 - What faster AI could unlock\n1:49 - Waiting for a coding agent\n3:20 - What web latency taught us\n5:55 - Faster tokens versus more tokens\n8:05 - Matching accelerators to inference\n10:35 - Tool calls become the next bottleneck\n12:15 - Putting security agents in the request path\n15:07 - Building for an ultrafast future",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=EQHbmhPT4oY",
    "title": "From Filesystems to Databases — Joe Zein, Soal Labs",
    "published": "2026-12-03",
    "length_s": 0,
-   "views": 17561,
+   "views": 18028,
    "scores": {
     "C2": 10,
     "C3": 4,
@@ -944,7 +1125,7 @@
    ],
    "description": "An AI connector does not turn decades of private equity folders into a usable database. Joe Zein walks through the engineering work between those two states: deduplication, document parsing, typed extraction and entity resolution. He explains why the system of record lives in Postgres, where graph computations help, and how scoped MCP tools, human review and ongoing intake keep institutional knowledge usable for agents.\n\nSpeaker info:\n- https://soallabs.com/\n\nTimestamps:\n0:00 - Turning private equity folders into AI context\n1:23 - Why institutional context matters\n4:12 - From RAG and MCP to a system of record\n7:53 - Designing the data and context layers\n11:39 - The eight stage pipeline\n12:27 - Cataloging and deduplication\n13:41 - Classifying files before extraction\n14:57 - Parsing PDFs, tables and spreadsheets\n16:04 - The extraction cascade and provenance\n18:15 - Resolving entities across the archive\n19:38 - Graphs, record matching and clustering\n22:18 - Postgres and graphs do different jobs\n23:26 - Scoped MCP tools and reviewed writes\n25:14 - Keeping the system current",
    "scored_by": "model",
-   "views_date": "2026-12-06"
+   "views_date": "2026-12-07"
   },
   {
    "url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
