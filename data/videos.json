@@ -1,6 +1,6 @@
 {
  "channel": "https://www.youtube.com/@aiDotEngineer",
- "collected": "2026-12-08",
+ "collected": "2026-12-09",
  "components": [
   {
    "id": "C1",
@@ -246,11 +246,316 @@
  ],
  "videos": [
   {
+   "url": "https://www.youtube.com/watch?v=G1vNAkHrKIQ",
+   "title": "AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind",
+   "published": "2026-12-09",
+   "length_s": 0,
+   "views": 392,
+   "scores": {
+    "C1": 8,
+    "C3": 4,
+    "C6": 7
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Gemini audio and multimodal agents"
+    },
+    {
+     "t": "3:25",
+     "title": "Smart transcription"
+    },
+    {
+     "t": "6:19",
+     "title": "Add voice input to managed agents"
+    },
+    {
+     "t": "7:21",
+     "title": "Speech generation"
+    },
+    {
+     "t": "9:47",
+     "title": "Design and test a custom voice"
+    },
+    {
+     "t": "13:43",
+     "title": "Extend managed agents with audio skills"
+    },
+    {
+     "t": "16:31",
+     "title": "Gemini Live and background reasoning"
+    },
+    {
+     "t": "20:57",
+     "title": "Live voice, video and multilingual demo"
+    },
+    {
+     "t": "24:26",
+     "title": "Connect Live API to remote agent tools"
+    },
+    {
+     "t": "27:06",
+     "title": "Live jukebox and Lyria music generation"
+    },
+    {
+     "t": "31:20",
+     "title": "Questions: live applications and access"
+    },
+    {
+     "t": "36:09",
+     "title": "Native audio versus cascaded voice pipelines"
+    },
+    {
+     "t": "39:46",
+     "title": "Closing takeaways"
+    }
+   ],
+   "description": "Voice can become an interface for delegating work to remote agents. Thor Schaeff demonstrates Gemini audio understanding, smart transcription, custom voices and the Live API, then explains how conversational audio can coordinate work in a managed sandbox. A live music generation demo and audience questions explore the tradeoffs between native audio models and cascaded voice pipelines, including latency, observability and control.\n\nSpeaker info:\n- https://thorweb.dev/\n- https://github.com/thorwebdev\n- https://github.com/google-gemini/gemini-live-api-examples\n\nTimestamps:\n0:00 - Gemini audio and multimodal agents\n3:25 - Smart transcription\n6:19 - Add voice input to managed agents\n7:21 - Speech generation\n9:47 - Design and test a custom voice\n13:43 - Extend managed agents with audio skills\n16:31 - Gemini Live and background reasoning\n20:57 - Live voice, video and multilingual demo\n24:26 - Connect Live API to remote agent tools\n27:06 - Live jukebox and Lyria music generation\n31:20 - Questions: live applications and access\n36:09 - Native audio versus cascaded voice pipelines\n39:46 - Closing takeaways",
+   "scored_by": "model",
+   "views_date": "2026-12-09"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8y9S9nh60zQ",
+   "title": "AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind",
+   "published": "2026-12-09",
+   "length_s": 0,
+   "views": 3426,
+   "scores": {
+    "C3": 9,
+    "C7": 10,
+    "C9": 7
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "From Antigravity to remote agents"
+    },
+    {
+     "t": "3:46",
+     "title": "Workshop plan and repository"
+    },
+    {
+     "t": "5:09",
+     "title": "Managed sandbox and state"
+    },
+    {
+     "t": "9:07",
+     "title": "API keys and local setup"
+    },
+    {
+     "t": "11:53",
+     "title": "Create the GitHub OAuth application"
+    },
+    {
+     "t": "18:26",
+     "title": "Make a managed agent API call"
+    },
+    {
+     "t": "21:00",
+     "title": "Define the PR reviewer with skills"
+    },
+    {
+     "t": "24:41",
+     "title": "Questions: compute, tracing and environments"
+    },
+    {
+     "t": "28:53",
+     "title": "Keep tokens outside the sandbox"
+    },
+    {
+     "t": "31:40",
+     "title": "Use credentials with remote MCP"
+    },
+    {
+     "t": "33:54",
+     "title": "Connect GitHub OAuth to the agent"
+    },
+    {
+     "t": "36:07",
+     "title": "Questions: authentication and agent identity"
+    },
+    {
+     "t": "38:12",
+     "title": "Recap and workshop resources"
+    }
+   ],
+   "description": "A remote coding agent needs tools, persistent state and credentials it can use without exposing their values. Philipp Schmid builds a GitHub pull request reviewer with Gemini Managed Agents, reusable skills and remote MCP. The workshop walks through API access, GitHub OAuth and environment setup, then explains how the Credentials API and an egress proxy keep secrets outside the sandbox while allowing the agent to call external services.\n\nSpeaker info:\n- https://www.philschmid.de/philipp-schmid\n- https://github.com/philschmid\n- https://github.com/google-gemini/gemini-managed-agents-workshop\n\nTimestamps:\n0:00 - From Antigravity to remote agents\n3:46 - Workshop plan and repository\n5:09 - Managed sandbox and state\n9:07 - API keys and local setup\n11:53 - Create the GitHub OAuth application\n18:26 - Make a managed agent API call\n21:00 - Define the PR reviewer with skills\n24:41 - Questions: compute, tracing and environments\n28:53 - Keep tokens outside the sandbox\n31:40 - Use credentials with remote MCP\n33:54 - Connect GitHub OAuth to the agent\n36:07 - Questions: authentication and agent identity\n38:12 - Recap and workshop resources",
+   "scored_by": "model",
+   "views_date": "2026-12-09"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GURwzKssTnk",
+   "title": "AFK Engineering (Part 1): From Terminal to Remote Agents — Ivan Leo, Google DeepMind",
+   "published": "2026-12-09",
+   "length_s": 0,
+   "views": 9964,
+   "scores": {
+    "C2": 4,
+    "C3": 7,
+    "C4": 7
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction to AFK Engineering"
+    },
+    {
+     "t": "1:34",
+     "title": "Ivan Leo and the agent workflow"
+    },
+    {
+     "t": "4:24",
+     "title": "Invest in process and reusable tools"
+    },
+    {
+     "t": "5:53",
+     "title": "Antigravity app, CLI and shared state"
+    },
+    {
+     "t": "8:04",
+     "title": "Local and remote projects"
+    },
+    {
+     "t": "10:09",
+     "title": "Daily automations"
+    },
+    {
+     "t": "11:39",
+     "title": "Give agents context and clear goals"
+    },
+    {
+     "t": "14:05",
+     "title": "Build tools around existing APIs"
+    },
+    {
+     "t": "16:27",
+     "title": "A writing skill from real examples"
+    },
+    {
+     "t": "17:56",
+     "title": "Find blockers and automate checks"
+    },
+    {
+     "t": "20:36",
+     "title": "Grow scripts into reusable tooling"
+    },
+    {
+     "t": "22:36",
+     "title": "Verify the slide conversion workflow"
+    },
+    {
+     "t": "24:06",
+     "title": "Browser extension demo"
+    },
+    {
+     "t": "26:29",
+     "title": "Where to start this week"
+    }
+   ],
+   "description": "Repeatedly pasting context into a coding agent is work you can turn into a system. Ivan Leo demonstrates an Antigravity workflow built around raw context, clear definitions of good work and reusable tools. He shows how skills, command line interfaces, browser access and recurring retrospectives help agents handle everyday tasks, while keeping human judgment focused on goals, verification and improving the process.\n\nSpeaker info:\n- https://ivanleo.com/\n- https://github.com/ivanleomk\n- https://antigravity.google/\n\nTimestamps:\n0:00 - Introduction to AFK Engineering\n1:34 - Ivan Leo and the agent workflow\n4:24 - Invest in process and reusable tools\n5:53 - Antigravity app, CLI and shared state\n8:04 - Local and remote projects\n10:09 - Daily automations\n11:39 - Give agents context and clear goals\n14:05 - Build tools around existing APIs\n16:27 - A writing skill from real examples\n17:56 - Find blockers and automate checks\n20:36 - Grow scripts into reusable tooling\n22:36 - Verify the slide conversion workflow\n24:06 - Browser extension demo\n26:29 - Where to start this week",
+   "scored_by": "model",
+   "views_date": "2026-12-09"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8ySD9XA19_Y",
+   "title": "Build Your Own Agent Harness with eve and Vercel — Owen Kephart, Vercel",
+   "published": "2026-12-08",
+   "length_s": 0,
+   "views": 13422,
+   "scores": {
+    "C3": 6,
+    "C4": 6,
+    "C7": 7,
+    "C9": 8
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction: eve and company agents"
+    },
+    {
+     "t": "4:47",
+     "title": "The agent loop and filesystem layout"
+    },
+    {
+     "t": "6:50",
+     "title": "Connecting agents through channels"
+    },
+    {
+     "t": "10:11",
+     "title": "Permissions tied to the person asking"
+    },
+    {
+     "t": "13:20",
+     "title": "Durable workflows and serverless compute"
+    },
+    {
+     "t": "17:12",
+     "title": "Separate the harness from sandboxed code"
+    },
+    {
+     "t": "20:11",
+     "title": "Testing changes to tools and skills"
+    },
+    {
+     "t": "22:57",
+     "title": "Workshop setup and questions"
+    },
+    {
+     "t": "26:28",
+     "title": "Initialize eve and add a custom tool"
+    },
+    {
+     "t": "28:55",
+     "title": "Connect Slack and deploy the bot"
+    },
+    {
+     "t": "31:50",
+     "title": "Build a multiplayer flag quiz"
+    },
+    {
+     "t": "38:02",
+     "title": "Enforce human approval policies"
+    },
+    {
+     "t": "41:24",
+     "title": "Local testing, evaluations and Slack simulation"
+    },
+    {
+     "t": "44:14",
+     "title": "Questions about sandbox architecture"
+    },
+    {
+     "t": "46:34",
+     "title": "Ambient listening and a live search outage"
+    },
+    {
+     "t": "53:32",
+     "title": "Handle errors before they reach users"
+    },
+    {
+     "t": "55:11",
+     "title": "Session durability and trace deletion"
+    },
+    {
+     "t": "58:21",
+     "title": "Credentials through a sandbox proxy"
+    }
+   ],
+   "description": "Getting an agent to answer a question is easier than giving it a safe place to work. Owen Kephart builds a harness with eve and Vercel, connecting chat, user permissions, durable execution and isolated sandboxes. The workshop walks through tools, skills, approval policies and evaluations, then tests a Slack bot against the practical failures that appear when agents leave the local development loop.\n\nSpeaker info:\n- https://www.linkedin.com/in/owenkephart\n- https://github.com/OwenKephart\n- https://github.com/vercel/eve\n\nTimestamps:\n0:00 - Introduction: eve and company agents\n4:47 - The agent loop and filesystem layout\n6:50 - Connecting agents through channels\n10:11 - Permissions tied to the person asking\n13:20 - Durable workflows and serverless compute\n17:12 - Separate the harness from sandboxed code\n20:11 - Testing changes to tools and skills\n22:57 - Workshop setup and questions\n26:28 - Initialize eve and add a custom tool\n28:55 - Connect Slack and deploy the bot\n31:50 - Build a multiplayer flag quiz\n38:02 - Enforce human approval policies\n41:24 - Local testing, evaluations and Slack simulation\n44:14 - Questions about sandbox architecture\n46:34 - Ambient listening and a live search outage\n53:32 - Handle errors before they reach users\n55:11 - Session durability and trace deletion\n58:21 - Credentials through a sandbox proxy",
+   "scored_by": "model",
+   "views_date": "2026-12-09"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=1KedACPCONk",
    "title": "The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks",
    "published": "2026-12-08",
    "length_s": 0,
-   "views": 6232,
+   "views": 19610,
    "scores": {
     "C2": 6,
     "C4": 4,
@@ -295,14 +600,14 @@
    ],
    "description": "An agent exploring several possible fixes needs isolated copies of more than its conversation. Ankit Mathur explains the infrastructure behind a workforce of agents, from branchable data and persistent memory to sandboxes and file systems. He shows why each branch needs the original working state, how shared memory can be consolidated, and how branching lets agents test competing approaches before changes reach production.\n\nSpeaker info:\n- https://www.linkedin.com/in/ankmathur96/\n- https://neon.com/docs/introduction/branching\n\nTimestamps:\n0:00 - Why agents need to explore\n2:40 - Agent teams need realistic worlds\n4:44 - Fix broken data pipelines in isolated branches\n6:51 - A Postgres native agent platform\n8:17 - Shared memory and branchable memories\n10:41 - Copy-on-write database branching\n11:13 - Branchable file systems and sandboxes\n13:36 - Investigate security incidents in parallel",
    "scored_by": "model",
-   "views_date": "2026-12-08"
+   "views_date": "2026-12-09"
   },
   {
    "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
    "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
    "published": "2026-12-07",
    "length_s": 0,
-   "views": 108860,
+   "views": 155892,
    "scores": {
     "C1": 7,
     "C2": 6,
@@ -350,14 +655,14 @@
    ],
    "description": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason to retest the tools and instructions around it.\n\nSpeaker info:\n- https://www.philschmid.de/\n- https://github.com/philschmid\n- https://www.philschmid.de/code-mode\n\nTimestamps:\n0:00 - Introduction\n1:35 - How models learn agentic work\n2:52 - Rebuilding the harness around Bash\n5:42 - Shorter system prompts\n6:18 - Comparing harness accuracy and cost\n9:11 - Demos: structured tools versus Bash\n11:11 - Why stronger models chain more commands\n13:10 - Measuring token efficiency\n13:58 - Code Mode, MCP and what comes next",
    "scored_by": "model",
-   "views_date": "2026-12-08"
+   "views_date": "2026-12-09"
   },
   {
    "url": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
    "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry",
    "published": "2026-12-07",
    "length_s": 0,
-   "views": 16059,
+   "views": 21705,
    "scores": {
     "C2": 7,
     "C10": 7,
@@ -416,14 +721,14 @@
    ],
    "description": "A migration can compile, pass tests and still leave two incompatible ways of doing everything. Justin Poehnelt shows how he used static analysis rules, shrinking ignore lists and temporary skills to finish an Effect migration. His benchmarks compare rules, skills and linters, revealing how different constraints change agent shortcuts, public interfaces, testing behavior and cost. The goal is a completed migration that preserves the intended business logic.\n\nSpeaker info:\n- https://justin.poehnelt.com/\n- https://x.com/JPoehnelt\n- https://justin.poehnelt.com/posts/finishing-agent-migrations-ast-grep/\n\nTimestamps:\n0:00 - Introduction\n1:56 - Migrating a codebase to Effect\n3:29 - How swallowed errors survive a migration\n5:06 - Static analysis rules and ignore lists\n6:36 - Temporary and permanent skills\n8:35 - Preserving business logic while migrating\n10:13 - Migration failures in production\n11:53 - Benchmarking rules and skills together\n15:29 - Shortcuts and public interface changes\n18:17 - How tools change agent behavior\n20:47 - What linters change\n22:15 - A practical migration checklist",
    "scored_by": "model",
-   "views_date": "2026-12-08"
+   "views_date": "2026-12-09"
   },
   {
    "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
    "title": "Machine Trust — CJ Avilla, Anthropic",
    "published": "2026-12-06",
    "length_s": 0,
-   "views": 14704,
+   "views": 16069,
    "scores": {
     "C7": 10
    },
@@ -476,14 +781,14 @@
    ],
    "description": "Trust becomes a design problem when agents act beyond what people can inspect. CJ Avilla develops a framework for trustworthy AI systems built around the model, boundaries, observation and response. Using Claude Managed Agents examples, he explains how credentials, network limits, session reviews and human signed policy ceilings can constrain autonomy, then shows how evidence can expand or shrink permissions and limit the damage when something goes wrong.\n\nSpeaker info:\n- https://www.cjav.dev/\n- https://github.com/cjavdev\n- https://platform.claude.com/cookbook/managed-agents-cma-agent-security-review\n\nTimestamps:\n0:00 - Introduction\n2:33 - Trust and the limits of verification\n5:59 - Common agent failure modes\n7:23 - How institutions manufacture trust\n10:50 - Four layers of agent trust and the model\n14:21 - Bounding agents and protecting credentials\n16:30 - Base policies and human signed ceilings\n19:05 - Watching agents and automated checks\n21:32 - Session security reviews and OpenTelemetry\n23:27 - Responding and limiting the blast radius\n25:26 - Build trustworthy systems for the next model",
    "scored_by": "model",
-   "views_date": "2026-12-08"
+   "views_date": "2026-12-09"
   },
   {
    "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
    "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
    "published": "2026-12-06",
    "length_s": 0,
-   "views": 35216,
+   "views": 37157,
    "scores": {
     "C1": 8,
     "C2": 4,
@@ -542,14 +847,14 @@
    ],
    "description": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks and improvements to memory movement and launch overhead.\n\nSpeaker info:\n- https://philipkiely.com/\n- https://x.com/philipkiely\n- https://www.baseten.co/inference-engineering/\n\nTimestamps:\n0:00 - Introduction\n2:22 - Request routing before inference optimization\n5:25 - Predicting task success and cost\n7:10 - Controlling benchmark noise\n8:30 - Learning useful routing signals\n11:44 - Evaluating routers and latency\n14:23 - Prefix caching and session affinity\n15:35 - When context compaction pays off\n17:56 - Agentic kernels in production\n19:40 - Model and kernel level optimization\n20:39 - Fusion and kernel launch overhead\n22:45 - Image generation workloads and whole system results",
    "scored_by": "model",
-   "views_date": "2026-12-08"
+   "views_date": "2026-12-09"
   },
   {
    "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
    "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
    "published": "2026-12-05",
    "length_s": 0,
-   "views": 29082,
+   "views": 30799,
    "scores": {
     "C2": 8,
     "C4": 9,
@@ -638,14 +943,14 @@
    ],
    "description": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matters before pursuing more open ended systems.\n\nSpeaker info:\n- https://x.com/yacinelearning\n- https://www.linkedin.com/in/yacinemahdid/\n- https://datadom.co/\n\nTimestamps:\n0:00 - Introduction and the agent loop\n4:10 - Compaction: managing a growing context\n6:12 - External context and recursive language models\n9:14 - Code as the interface to tools\n10:33 - Continual harnesses and reusable learning\n13:39 - Sandbox boundaries and reward hacking\n16:05 - Orchestrators and specialized workers\n18:20 - Agent communication and monitoring\n22:04 - Autoresearch and the limits of repeated search\n26:00 - Failure modes: benchmarks, persistence and verification\n31:01 - Manufacturing data and expert feedback\n33:47 - Industrial quoting and domain expertise\n37:51 - Agent assisted video editing\n41:46 - Harnesses, explicit rules and expert review\n46:04 - The outer loop and context memory hierarchy\n48:58 - Using specialized models as tools\n50:39 - Learned context editing\n52:35 - Continual training and model collapse risks\n56:10 - Practical steps: traces, outcomes and feedback",
    "scored_by": "model",
-   "views_date": "2026-12-08"
+   "views_date": "2026-12-09"
   },
   {
    "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
    "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
    "published": "2026-12-05",
    "length_s": 0,
-   "views": 13929,
+   "views": 14412,
    "scores": {
     "C10": 9,
     "C12": 7
@@ -687,14 +992,14 @@
    ],
    "description": "When agents can build almost anything, deciding what deserves to exist becomes the hard part. Ishaan Dey shares lessons from designing and shipping Google Antigravity: scale with improving model intelligence, revisit assumptions that stronger models make obsolete, and give users room to create their own tools. Through examples from agent swarms, plugins and the agent manager interface, he argues for fast iteration that protects human judgment.\n\nSpeaker info:\n- https://www.ishaand.com/\n- https://x.com/ishaandey_\n- https://antigravity.google/\n\nTimestamps:\n0:00 - Introduction\n2:34 - The Antigravity feedback loop at Google\n3:21 - Scale with improving intelligence\n5:01 - Rebuild your foundations\n7:02 - Create a platform for ambition\n9:15 - Protect human judgment\n10:08 - Rethinking the agent manager interface\n11:50 - Make room to think",
    "scored_by": "model",
-   "views_date": "2026-12-08"
+   "views_date": "2026-12-09"
   },
   {
    "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
    "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
    "published": "2026-12-05",
    "length_s": 0,
-   "views": 18169,
+   "views": 18899,
    "scores": {
     "C2": 10,
     "C3": 9,
@@ -754,14 +1059,14 @@
    ],
    "description": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts.\n\nSpeaker info:\n- https://www.fivetran.com/people/george-fraser\n- https://fivetran.com/docs/context-layer/agents-schema\n\nTimestamps:\n0:00 - Introduction\n1:13 - From dashboards to data grounded agents\n2:30 - Patterns from Ramp, Stripe and DoorDash\n4:32 - Reusing the modern data stack\n6:20 - Why the MCP web fails for analytics\n9:04 - Fivetran’s internal agent architecture\n10:38 - Giving agents a map of the database\n13:49 - Unstructured data and vector indexes\n14:47 - Building an F1 analyst with BigQuery and dbt\n18:33 - Connectors, embeddings, evaluations and hybrid queries\n21:50 - Live demo: asking the F1 data agent\n26:24 - Why the data team should own context",
    "scored_by": "model",
-   "views_date": "2026-12-08"
+   "views_date": "2026-12-09"
   },
   {
    "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
    "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
    "published": "2026-12-04",
    "length_s": 0,
-   "views": 49223,
+   "views": 53574,
    "scores": {
     "C2": 6,
     "C4": 8,
@@ -856,7 +1161,7 @@
    ],
    "description": "A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automations and human steering, then discuss code review, team collaboration and the limits of handing off longer software tasks.\n\nSpeaker info:\nRoss Cefalu:\n- https://www.linkedin.com/in/rcefalu/\nDex Horthy:\n- https://x.com/dexhorthy\nWorkshop resource:\n- https://github.com/humanlayer/skills\n\nTimestamps:\n0:00 - Introduction\n1:33 - From prompts to delegated workstreams\n3:30 - Development, migrations and automation use cases\n9:11 - Setting up compute, goals and involvement\n11:47 - Orchestrators, agents and machines\n16:07 - Shared context across a long project\n18:14 - Pull requests and recurring automations\n21:46 - Q&A: models and development workflows\n24:27 - Dex Horthy: a running workstream demo\n29:06 - RPI skills, planning and automation triggers\n34:14 - Agent communication and human steering\n36:21 - Planning and architecture on a larger team\n39:27 - PR walkthroughs, semantic diffs and validation\n42:00 - Turning review patterns into skills and lint rules\n47:01 - Integration limits and trusting AI reviews\n49:53 - Keeping specs and code aligned\n51:50 - Worktrees versus cloud sandboxes\n54:44 - Uses beyond engineering\n55:53 - Review bottlenecks and measuring improvements\n58:32 - Team collaboration and closing questions",
    "scored_by": "model",
-   "views_date": "2026-12-08"
+   "views_date": "2026-12-09"
   },
   {
    "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
