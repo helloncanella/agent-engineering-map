@@ -246,11 +246,91 @@
  ],
  "videos": [
   {
+   "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+   "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+   "published": "2026-12-16",
+   "length_s": 0,
+   "views": 2013,
+   "scores": {
+    "C3": 5,
+    "C4": 6,
+    "C5": 6,
+    "C6": 5,
+    "SF": 8
+   },
+   "keywords": [],
+   "chapters": [
+    {
+     "t": "0:00",
+     "title": "Introduction and Kiro Crew overview"
+    },
+    {
+     "t": "2:50",
+     "title": "Why agent work needs more than chat"
+    },
+    {
+     "t": "4:57",
+     "title": "What goes into a Crew app"
+    },
+    {
+     "t": "6:07",
+     "title": "A software factory for issue triage"
+    },
+    {
+     "t": "7:50",
+     "title": "Backlog Factory and workshop setup"
+    },
+    {
+     "t": "11:17",
+     "title": "Getting the workshop repository"
+    },
+    {
+     "t": "13:40",
+     "title": "Installing and enabling the workshop app"
+    },
+    {
+     "t": "18:21",
+     "title": "Starting the guided labs"
+    },
+    {
+     "t": "19:30",
+     "title": "Triaging issues on the board"
+    },
+    {
+     "t": "20:57",
+     "title": "Adding a bug reproducer"
+    },
+    {
+     "t": "23:56",
+     "title": "Adding the reviewer agent"
+    },
+    {
+     "t": "26:46",
+     "title": "Reviewing diffs and parallel agent work"
+    },
+    {
+     "t": "29:13",
+     "title": "Customizing and sharing the app"
+    },
+    {
+     "t": "30:51",
+     "title": "Recap: From issue to reviewed fix"
+    },
+    {
+     "t": "35:05",
+     "title": "Resources and event announcements"
+    }
+   ],
+   "description": "Chat is not always the right interface for an agent’s work. Arundeep Nagaraj and Dan Kiuna build a Kiro Crew app that turns a backlog into a board for triage, bug reproduction, fixes and review. The workshop connects a custom interface to parallel agents and a human merge decision, then shows how to package the workflow as an app that teammates can install and extend.\n\nSpeaker info:\n- https://ai.engineer/speakers/arundeep-nagaraj\n- https://github.com/nadetastic\n- https://github.com/kirodotdev-labs/sample-kiro-crew-app-workshop\n\nRecorded at AI Engineer Code Summit on November 10, 2026. The event credits and hackathon offers mentioned in this recording have ended.\n\nTimestamps:\n0:00 - Introduction and Kiro Crew overview\n2:50 - Why agent work needs more than chat\n4:57 - What goes into a Crew app\n6:07 - A software factory for issue triage\n7:50 - Backlog Factory and workshop setup\n11:17 - Getting the workshop repository\n13:40 - Installing and enabling the workshop app\n18:21 - Starting the guided labs\n19:30 - Triaging issues on the board\n20:57 - Adding a bug reproducer\n23:56 - Adding the reviewer agent\n26:46 - Reviewing diffs and parallel agent work\n29:13 - Customizing and sharing the app\n30:51 - Recap: From issue to reviewed fix\n35:05 - Resources and event announcements",
+   "scored_by": "model",
+   "views_date": "2026-12-16"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=bQp756z71R0",
    "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
    "published": "2026-12-15",
    "length_s": 0,
-   "views": 6834,
+   "views": 15857,
    "scores": {
     "C8": 4,
     "C9": 5,
@@ -337,7 +417,7 @@
    "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
    "published": "2026-12-15",
    "length_s": 0,
-   "views": 11217,
+   "views": 16648,
    "scores": {
     "C2": 7
    },
@@ -405,7 +485,7 @@
    "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
    "published": "2026-12-14",
    "length_s": 0,
-   "views": 25291,
+   "views": 28791,
    "scores": {
     "C2": 4,
     "C4": 5,
@@ -490,7 +570,7 @@
    "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
    "published": "2026-12-14",
    "length_s": 0,
-   "views": 8628,
+   "views": 9304,
    "scores": {
     "C2": 8,
     "C9": 5,
@@ -564,7 +644,7 @@
    "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
    "published": "2026-12-13",
    "length_s": 0,
-   "views": 18674,
+   "views": 19182,
    "scores": {
     "C4": 8,
     "C5": 4,
@@ -647,7 +727,7 @@
    "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
    "published": "2026-12-13",
    "length_s": 0,
-   "views": 12617,
+   "views": 13041,
    "scores": {
     "C2": 6,
     "C3": 6,
@@ -728,7 +808,7 @@
    "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
    "published": "2026-12-12",
    "length_s": 0,
-   "views": 15509,
+   "views": 15851,
    "scores": {
     "C5": 4,
     "C7": 9,
@@ -790,7 +870,7 @@
    "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
    "published": "2026-12-12",
    "length_s": 0,
-   "views": 15563,
+   "views": 15902,
    "scores": {
     "C4": 8,
     "C5": 8,
@@ -846,7 +926,7 @@
    "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
    "published": "2026-12-11",
    "length_s": 0,
-   "views": 46229,
+   "views": 47492,
    "scores": {
     "C10": 9,
     "C12": 10,
@@ -924,7 +1004,7 @@
    "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
    "published": "2026-12-11",
    "length_s": 0,
-   "views": 16841,
+   "views": 17145,
    "scores": {
     "C4": 4,
     "C5": 4,
@@ -984,7 +1064,7 @@
    "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa",
    "published": "2026-12-10",
    "length_s": 0,
-   "views": 22463,
+   "views": 22712,
    "scores": {
     "C2": 10,
     "C3": 4
@@ -1029,7 +1109,7 @@
    "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
    "published": "2026-12-10",
    "length_s": 0,
-   "views": 55747,
+   "views": 56895,
    "scores": {
     "C4": 4,
     "C7": 4,
@@ -1080,7 +1160,7 @@
    "title": "AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind",
    "published": "2026-12-09",
    "length_s": 0,
-   "views": 11368,
+   "views": 11433,
    "scores": {
     "C1": 8,
     "C3": 4,
@@ -1150,7 +1230,7 @@
    "title": "AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind",
    "published": "2026-12-09",
    "length_s": 0,
-   "views": 10719,
+   "views": 10789,
    "scores": {
     "C3": 9,
     "C7": 10,
